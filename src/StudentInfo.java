@@ -1,3 +1,4 @@
+//Github: https://github.com/greenbuckle
 public class StudentInfo{
     String FN;//first name
     String LN;// last name
